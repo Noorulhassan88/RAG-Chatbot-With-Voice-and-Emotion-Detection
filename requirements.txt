@@ -1,0 +1,9 @@
+streamlit
+langchain
+openai
+faiss-cpu
+gtts
+streamlit-mic-recorder
+pypdf
+langchain_community
+tiktoken
